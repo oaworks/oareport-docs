@@ -8,6 +8,12 @@ description: >-
 
 {% updates format="full" %}
 {% if visitor.claims.unsigned.org === "wellcome" %}
+{% update date="2026-12-07" tags="changed,wellcome-trust" %}
+## Post publication check actions start from August 21, 2026
+
+Actions for the post publication check now only include articles published on or after August 21, 2026, as requested by Wellcome. Previously, all articles published in 2026 were included. This reduces the list from around 1,000 to around 230 articles.
+{% endupdate %}
+
 {% update date="2026-11-18" tags="fixed,wellcome-trust" %}
 ## \~3400 false positives removed
 
