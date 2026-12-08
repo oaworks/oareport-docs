@@ -7,7 +7,51 @@ description: >-
 # Product updates
 
 {% updates format="full" %}
+{% update date="2026-12-08" tags="changed" %}
+## More reliable Europe PMC updates, and faster data processing
+
+More works in OA.Report now show their Europe PMC full text and license, and that information is less likely to drop out temporarily thanks to improving how Europe PMC is called. This should keep Europe PMC information more consistent with other sources and lets all data be processed faster.
+{% endupdate %}
+
+{% update date="2026-12-08" tags="changed" %}
+## More reliable Crossref updates
+
+Works now keep their Crossref data when Crossref is unavailable, which should reduce occurrences of works entering, leaving and re-entering reports.
+{% endupdate %}
+
+{% update date="2026-12-08" tags="changed" %}
+## Newer OpenAlex data improves open access, license and author information
+
+OA.Report now uses more recent OpenAlex data, including its improvements to Open Access locations, licenses, authors, affiliations, and record types. As a result, records are slightly more open on average, and journal article counts fall by about 1% because conference abstracts, data papers, and corrections are now categorized separately.
+{% endupdate %}
+
+{% update date="2026-12-08" tags="changed" %}
+## OA.Report moves to upgraded infrastructure
+
+OA.Report now runs on OA.Works' upgraded backend infrastructure provides stronger data protection, faster loading, and enables quicker delivery of data quality improvements and new features. For example, reports load 30% faster, and backups introduced after this year's data loss, which previously covered only OA.Report, now cover all our data.
+{% endupdate %}
+
+{% if visitor.claims.unsigned.org === "gates-foundation" %}
+{% update date="2026-12-08" tags="changed,gates-foundation" %}
+## Journal articles previously mischaracterized as preprints now corrected
+
+The affected works are recent articles that OpenAlex previously listed as preprints. The 2026 preprint count falls by about 1% as a result, and those works now appear in Gates' journal article figures.
+{% endupdate %}
+
+{% update date="2026-12-08" tags="changed,gates-foundation" %}
+## Some preprints show their journal article's date
+
+Due to OpenAlex's merging of preprints and journal articles, and the way this appears in Unpaywall, some preprints take their journal article's publication date and data availability statement (DAS). This raises the 2025 preprint count by about 2%, and the share of preprints with a DAS across all years by 1.5%.
+{% endupdate %}
+{% endif %}
+
 {% if visitor.claims.unsigned.org === "wellcome" %}
+{% update date="2026-12-08" tags="changed,wellcome-trust" %}
+## Wellcome Open Research articles now counted as journal articles
+
+About 2,800 Wellcome Open Research articles, along with other journal articles that OpenAlex previously listed as preprints, move from Wellcome's preprint figures to journal article figures, so journal articles rise by about 3% in 2025 and about 1.5% in 2026. Across all years, the share of journal articles with a data availability statement rises by around 1%.
+{% endupdate %}
+
 {% update date="2026-12-07" tags="changed,wellcome-trust" %}
 ## Post publication check actions start from August 21, 2026
 
